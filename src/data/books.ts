@@ -555,70 +555,80 @@ export const books: Book[] = [
     "/hungergames/16.jpg",
   ],
   },
-  //   {
-  //   id: 9,
-  //   title: "",
-  //   author: "",
-  //   cover: "/covers/.jpg",
+    {
+    id: 9,
+    title: "Рыцарь и мотылёк",
+    author: "Рейчел Гиллиг",
+    cover: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHdybkLEBuEFiSjscztlaitRbtrlKuHxg3Gq6HE-VZXA&s=10",
 
-  //   chosenBy: "",
-  //   readDate: " 2026",
+    chosenBy: "Голосование",
+    readDate: "Декабрь 2026",
 
-  //   reviews: [
-  //     {
-  //       name: "Ирина",
-  //       rating: "",
-  //       text: "",
-  //     },
-  //      {
-  //       name: "Баян",
-  //       rating: "",
-  //       text: "",
-  //      },
-  //      {
-  //       name: "Мэри",
-  //       rating: "",
-  //       text: "",
-  //     },
-  //      {
-  //       name: "Натали",
-  //       rating: "",
-  //       text: ""
-  //     }, {
-  //       name: "Камилла",
-  //       rating: "",
-  //      text: "",  
-  //     },
-  //      {
-  //       name: "Юлдуз",
-  //       rating: "",
-  //       text: ""
-  //     },
-  //      {
-  //       name: "Катя",
-  //       rating: "",
-  //       text: ""
-  //     },
-  //      {
-  //       name: "Ирина Р",
-  //       rating: "",
-  //       text: ""
-  //     },
-  //       {
-  //       name: "Алекса",
-  //       rating: "",
-  //       text: ""
-  //     },
+    reviews: [
+      {
+        name: "Ирина",
+        rating: "",
+        text: "",
+      },
+       {
+        name: "Баян",
+        rating: "",
+        text: "",
+       },
+       {
+        name: "Мэри",
+        rating: "",
+        text: "",
+      },
+       {
+        name: "Натали",
+        rating: "",
+        text: ""
+      }, {
+        name: "Камилла",
+        rating: "",
+       text: "",  
+      },
+       {
+        name: "Юлдуз",
+        rating: "",
+        text: ""
+      },
+       {
+        name: "Катя",
+        rating: "",
+        text: ""
+      },
+       {
+        name: "Ирина Р",
+        rating: "",
+        text: ""
+      },
+        {
+        name: "Алекса",
+        rating: "",
+        text: ""
+      },
 
 
-  //   ], 
-  //   photos: [
-  //   "//1.jpg",
-  //   "//2.jpg",
-  //   "//3.jpg",
+    ], 
+    photos: [
+    "/knight/1.jpg",
+    "/knight/2.jpg",
+    "/knight/3.jpg",
+    "/knight/4.jpg",
+    "/knight/5.jpg",
+    "/knight/6.jpg",
+    "/knight/7.jpg",
+    "/knight/8.jpg",
+    "/knight/9.jpg",
+    "/knight/10.jpg",
+    "/knight/11.jpg",
+    "/knight/12.jpg",
+    "/knight/13.jpg",
 
-  // ],
-  // },
+  ],
+  },
   //   {
   //   id: 10,
   //   title: "",
